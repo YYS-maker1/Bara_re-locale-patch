@@ -1,0 +1,13 @@
+# ---- build output ----
+src/out/
+*.obj
+*.res
+*.pdb
+
+# ---- release assets live in GitHub Releases, not in git ----
+*.zip
+/StartJP转区补丁_v1.*/
+
+# ---- local test leftovers ----
+_jp_test_result.txt
+*.log
