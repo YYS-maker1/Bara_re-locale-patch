@@ -40,7 +40,7 @@ bg\bg乱码01
 
 ## 快速开始
 
-1. 到本仓库的 [Releases](../../releases) 页面下载最新的 `StartJP转区补丁_vX.Y.zip`
+1. 到本仓库的 [Releases](../../releases) 页面下载最新的 `StartJP-locale-patch-vX.Y.zip`
 2. 解压，把里面的文件放进**游戏安装目录**（和 `Bara_re.exe` 同一层）：
 
    ```
